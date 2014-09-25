@@ -1,6 +1,3 @@
-# Bugs and Limitations
-* * *
-
 ## Known Bugs
 These bugs have been found at the current release and will be fixed at the following release. If the bug is stroke through, it means the bug have been fixed at the current release.
 

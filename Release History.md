@@ -1,6 +1,3 @@
-# Release History
-* * *
-
 * **Beta ver. - January 24, 2014**
     1. New feature: Zonal identification providing pixel values and positions.
     2. New feature: Manual pixel values edition.

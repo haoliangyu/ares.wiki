@@ -1,6 +1,3 @@
-# Supported Pixel Type
-* * *
-
 Raster Editor perfectly supports those most used pixel types in ArcMap. However, due to the limitation of C#, some very uncommonly seen pixel types are not covered by Raster Editor.
  
 ArcMap Pixel Type  | Description                     | Corresponding C# Data Type  | Supported

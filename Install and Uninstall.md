@@ -1,5 +1,3 @@
-# Install and Uninstall
-* * *
 ## Install
 Three steps to install the Raster Editor toolbar:
 

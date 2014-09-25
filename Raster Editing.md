@@ -1,5 +1,3 @@
-# Raster Editing
-* * *
 The Raster Editor provides handy manual value editing function for raster image in ArcMap. 
 
 **Current version**: 1.0.1

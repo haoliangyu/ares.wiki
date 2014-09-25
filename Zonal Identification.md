@@ -1,6 +1,3 @@
-# Zonal Identification
-* * *
-
 **Current Version**: 1.1.1 Beta
 
 The extended identification function provides information about pixel values and their positions. Users can activate the tool after selecting a raster layer. It does not matter whether you are editing the layer.

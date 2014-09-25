@@ -1,0 +1,24 @@
+# Release History
+* * *
+
+* **Beta ver. - January 24, 2014**
+    1. New feature: Zonal identification providing pixel values and positions.
+    2. New feature: Manual pixel values edition.
+
+* **1.0 - January 31, 2014**
+    1. New feature: Zonal statistic by Identify Tool
+    2. New feature: More options for editing the whole ROI.
+    3. Bug fix: NoData pixels are not displayed now.
+
+* **1.0.1 - February 8, 2014**
+    1. New branch: ArcMap 10.0/10.1 compatible
+    2. Modification: Zonal statistic and editing of customized region are implemented.
+    3. Bug fix: several minor and major bugs fixed. 
+
+* **1.1.0 Beta - July 19, 2014**
+    1. New Feature: Go To Pixel tool
+    2. New Feature: Raster extent edit
+    3. Minor bug fix.
+
+* **1.1.1 Beta - July 27, 2014**
+    1. Bug fix: Clear some developing code that may cause crash of the addin.

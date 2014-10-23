@@ -17,5 +17,6 @@
     2. New Feature: Raster extent edit
     3. Minor bug fix.
 
-* **1.1.1 Beta - July 27, 2014**
+* **1.1.5408 - Ocober 22, 2014**
     1. Bug fix: Clear some developing code that may cause crash of the addin.
+    2. Bug fix: Issue #1

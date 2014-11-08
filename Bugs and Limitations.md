@@ -1,5 +1,5 @@
 ## Known Bugs
-These bugs have been found at the current release and will be fixed at the following release. If the bug is stroke through, it means the bug have been fixed at the current release.
+These bugs are found at the current release and will be fixed at the following release. If it is stroke through, it means the bug have been fixed at the current release.
 
 ### Minor Bugs
 These bugs will produce some unexpected results, but not affect the functionality of the editor.
@@ -12,9 +12,10 @@ These bugs will produce some unexpected results, but not affect the functionalit
 + <s>If users select position that is out of the extent of the raster layer, there may be an error.</s> (1.0.1)
 + <s> ArcMap may crash when the NoDataValue of the editing layer is not specified. </s> (1.1.1 Beta)
 + If the user edits a pixel without pressing "Enter" to confirm and select another immediately, it will raise an index error making the last editing disabled.
++ Occasionally the AddIn may be installed incorrectly and it leads to missing of components. A reinstallation will help.
 
 ### Major Bugs
-These bugs can lead to totally incorrect results beyond the original purpose. **Users should avoid them**.
+These bugs can lead to totally unexpected outcome beyond the original purpose. **Users should avoid them**.
 
 + <s>When users have selected pixels using Identify tool and immediately start the editing, the previous selection will remains without removal.</s> (1.0.1)
 + <s>If users remove the layer whose pixels are current selected using Identify tool, the selection will remain existing without removal.</s> (1.0.1)
@@ -25,7 +26,7 @@ These bugs can lead to totally incorrect results beyond the original purpose. **
 * * *
 
 ## Potential Bugs or Limitations
-These bugs or limitations may occur at some certain situations and they are not verified. Users should check this list in case the editing fails.
+These bugs or limitations may occur at some certain situations and they are not fully confirmed. Users should check this list in case the editing fails.
 
 + When a file is loaded into the ArcMap for two times and either one is being edited, it may raise a crash.
 + If too many pixels are selected at the same time, the ArcMap may lose respond.

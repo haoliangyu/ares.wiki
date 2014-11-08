@@ -20,3 +20,7 @@
 * **1.1.5408 - Ocober 22, 2014**
     1. Bug fix: Clear some developing code that may cause crash of the addin.
     2. Bug fix: Issue #1
+
+* **1.1.5425 - November 8, 2014**
+    1. New Feature: Add new edit option - Replace
+    2. New Feature: Add new menu option - Edit Form and Identify Form

@@ -24,3 +24,6 @@
 * **1.1.5425 - November 8, 2014**
     1. New Feature: Add new edit option - Replace
     2. New Feature: Add new menu option - Edit Form and Identify Form
+
+* **1.1.5437 - November 20, 2014**
+    1. Bug fix: Remove a null IColor error in ArcMap 10.0

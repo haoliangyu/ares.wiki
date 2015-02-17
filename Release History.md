@@ -1,3 +1,5 @@
+## ArcMap Raster Editor
+
 * **Beta ver. - January 24, 2014**
     1. New feature: Zonal identification providing pixel values and positions.
     2. New feature: Manual pixel values edition.
@@ -27,3 +29,10 @@
 
 * **1.1.5437 - November 20, 2014**
     1. Bug fix: Remove a null IColor error in ArcMap 10.0
+
+## ArcMap Raster Edit Suite
+
+* **0.1.3 - February 7, 2015**
+    1. Code structure update.
+    2. Functionality change: Removed combobox for layer selection.
+    3. Bug fix: Fixed issue #2, #4, #5

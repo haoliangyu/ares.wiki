@@ -1,45 +1,38 @@
-The ArcMap Raster Editor is a toolbar for ArcMap 10.x, providing a set of tools in order to improve the efficiency of minor raster editing. Its main features include:
-
-+ Click-and-edit, a simple process for pixel editing
-+ Regional identification of pixel values and simple statistic
-+ Quick locating interested pixels using row and column index
+The ArcMap Raster Edit Suit is an Add-In for ArcMap 10.x, providing a set of tools in order to improve the efficiency of raster layer editing.
 
 * * *
 
 The ArcMap Raster Editor toolbar will show at the top of your ArcMap once it is installed and selected into the platform.
 
-![toolbar](http://i62.tinypic.com/4hb9d2.png)
+![toolbar](http://haoliangyu.net/images/GIS/ares_editing/eidtor_toolbar.png)
 
 Tools on the toolbar include:
 
 |Icon|Tool|Description|
 |-----|-----|-----|
-|![Menu](http://i57.tinypic.com/4ux82p.png)|Editor Menu|Provide basic control of the toolbar.|
-|![Combobox](http://i58.tinypic.com/2ex6d7l.png)|Raster layer Selection Box|Show and select available raster layers in ArcMap. **You have to select one before using any other function.**|
-|![Select](http://i59.tinypic.com/35n9fzo.png)|Select|Open the selection dialog after starting a editing section.|
-|![Identify](http://i61.tinypic.com/2lvmu8m.png)|Identify|Open the identification dialog.|
-| ![GoToPixel](http://i60.tinypic.com/ot25h3.png)|Go To Pixel|Open a dialog to locate the interested pixel with given row and column index|
-
-* * *
+|![Menu](http://i59.tinypic.com/mlo6mg.png)|Editor Menu|Provide control of the toolbar.|
+|![Select & Edit](http://i59.tinypic.com/35n9fzo.png)|Select & Edit|Select and edit value of pixels after starting a editing section.|
+|![Identify](http://i61.tinypic.com/2lvmu8m.png)|Identify|Get the values and statistics of selected pixels.|
+|![GoToPixel](http://i60.tinypic.com/ot25h3.png)|Go To Pixel|Go to the pixel with given row and column index.|
 
 ## User Guide
 
 + **[Install and Uninstall](https://github.com/dz316424/arcmap-raster-editor/wiki/Install-and-Uninstall)**
 + **[Identify Pixels](https://github.com/dz316424/arcmap-raster-editor/wiki/Zonal-Identification)**
 + **[Edit Pixels](https://github.com/dz316424/arcmap-raster-editor/wiki/Raster-Editing)**
-+ **[Locate Interested Pixel](https://github.com/dz316424/arcmap-raster-editor/wiki/Go-To-Pixel-)**
++ **[Go To Pixel](https://github.com/dz316424/arcmap-raster-editor/wiki/Go-To-Pixel-)**
 
-If you meet any bugs or strange outputs, check [Bugs and Limitations].
+If you meet any bugs or strange outputs, please check [Bugs and Limitations].
 
-* * *
 ## Release and Update
 
-All information provided refers to the latest version and it may be conflict to previous versions (see the [Release History](https://bitbucket.org/dz316424/arcmap-raster-editor/wiki/Release%20History)). The current version is **1.1.1 Beta**.
-***
+All information provided refers to the latest version and it may be conflict to previous versions (see the [Release History](https://bitbucket.org/dz316424/arcmap-raster-editor/wiki/Release%20History)). The current version is **0.1.3**.
 
 ## Project Member
 
 + Haoliang Yu
-
++ Xuan Wnag
++ Jian Qing
++ Hancheng Nie
 
 

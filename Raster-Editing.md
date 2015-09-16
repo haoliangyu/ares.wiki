@@ -16,11 +16,11 @@ The Raster Editor provides handy manual value editing function for raster layer 
 
 + Click or drag a region of interest on the layer to selected pixels. All selected pixels will be highlighted on the map with a blue frame. **Noted that selecting too much pixels may lead to crash of ArcMap**.
 
-![Editing](http://haoliangyu.net/images/GIS/ares_editing/select_pixels.png)
+![Editing](https://github.com/haoliangyu/haoliangyu.github.io/blob/master/images/GIS/ares_editing/select_pixels.png)
 
 * Edit values of selected pixel at the **Raster Edit** Window. All edits will be highlighted on the map with a yellow symbol.
 
-![Edited](http://haoliangyu.net/images/GIS/ares_editing/edit_pixels.png)
+![Edited](https://github.com/haoliangyu/haoliangyu.github.io/blob/master/images/GIS/ares_editing/edit_pixels.png)
 
 Make sure your input value is compatible with the pixel type of the raster layer. Any pixel left blank will be considered as NoData Pixel.
 
